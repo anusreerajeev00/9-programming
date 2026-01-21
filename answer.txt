@@ -1,0 +1,21 @@
+Task 9 - Programming
+
+1) What the shebang line means:
+Shebang line: #!/usr/bin/env python3
+Meaning: It tells Linux to run this script using the Python 3 interpreter.
+
+2) How I executed hello.py without using python:
+chmod +x hello.py  (gives execute permission)
+./hello.py         (runs the script directly)
+
+3) Why Python can run directly but C requires compilation first:
+Python is interpreted, so it runs using an interpreter.
+C is compiled, so it must be compiled into an executable before running.
+
+Interpreter vs Compiler:
+Interpreter runs code line by line (Python).
+Compiler converts the full code into an executable first (C).
+
+4) Commands used to compile and run the C program:
+gcc hello.c -o hello  (compiles C code into an executable named hello)
+./hello               (runs the compiled program)
